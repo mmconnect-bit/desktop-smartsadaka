@@ -1,0 +1,4 @@
+Inter and Cormorant Garamond are licensed under the SIL Open Font License, Version 1.1.
+Inter: Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+Cormorant Garamond: Copyright 2015 The Cormorant Project Authors (https://github.com/CatharsisFonts/Cormorant)
+Full licence text: https://openfontlicense.org
